@@ -13,6 +13,10 @@ pipeline {
                 echo 'Build stage running'
             }
         }
+	stage ('Install dep') {
+	    steps {
+		echo 'This stage will install the dependencies'
+	    }
     }
 }
    
