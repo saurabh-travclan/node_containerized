@@ -17,6 +17,7 @@ pipeline {
 	    steps {
 		echo 'This stage will install the dependencies'
 	    }
+	}
     }
 }
    
